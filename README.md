@@ -1,5 +1,3 @@
-# fitcheck
-FitCheck App Prototype
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FitCheck Demo</title>
 <style>
 :root{--p:#7056c9;--dark:#49349b;--lav:#f0ecff;--ink:#252344;--muted:#77758c;--line:#e5e1f3}
